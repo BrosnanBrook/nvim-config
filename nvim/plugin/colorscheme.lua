@@ -5,7 +5,10 @@ vim.g.did_load_colorscheme_plugin = true
 
 require('modus-themes').setup {
   style = 'auto', -- follows vim.o.background: dark = Vivendi, light = Operandi
-  variant = 'default', -- 'default' | 'tinted' | 'deuteranopia' | 'tritanopia'
+  variants = {
+    modus_operandi = 'default',
+    modus__vivendi = 'default',
+  }
   transparent = false,
   dim_inactive = false,
   styles = {
