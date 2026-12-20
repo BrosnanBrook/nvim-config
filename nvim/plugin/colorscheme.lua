@@ -7,7 +7,7 @@ require('modus-themes').setup {
   style = 'auto', -- follows vim.o.background: dark = Vivendi, light = Operandi
   variants = {
     modus_operandi = 'default',
-    modus__vivendi = 'default',
+    modus_vivendi = 'default',
   },
   transparent = false,
   dim_inactive = false,

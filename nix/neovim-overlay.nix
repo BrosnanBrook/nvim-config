@@ -83,13 +83,13 @@ with final.pkgs.lib; let
     # (mkNvimPlugin inputs.wf-nvim "wf.nvim") # (example) keymap hints | https://github.com/Cassin01/wf.nvim
     # ^ bleeding-edge plugins from flake inputs
     which-key-nvim
-    clangd
   ];
 
   extraPackages = with pkgs; [
     # language servers, etc.
     lua-language-server
     nil # nix LSP
+    clang-tools # clangd (C/C++/CUDA/HIP LSP); finds per-project compilers via --query-driver
   ];
 in {
   # This is the neovim derivation
