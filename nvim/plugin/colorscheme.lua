@@ -8,7 +8,7 @@ require('modus-themes').setup {
   variants = {
     modus_operandi = 'default',
     modus__vivendi = 'default',
-  }
+  },
   transparent = false,
   dim_inactive = false,
   styles = {
