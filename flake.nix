@@ -12,6 +12,10 @@
     #   url = "github:Cassin01/wf.nvim";
     #   flake = false;
     # };
+    centerpad-nvim = {
+      url = "github:smithbm2316/centerpad.nvim";
+      flake = false; # plain repo, not a flake: just fetch the source
+    };
   };
 
   outputs = inputs @ {

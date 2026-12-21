@@ -81,6 +81,7 @@ with final.pkgs.lib; let
     # ^ libraries that other plugins depend on
     # bleeding-edge plugins from flake inputs
     # (mkNvimPlugin inputs.wf-nvim "wf.nvim") # (example) keymap hints | https://github.com/Cassin01/wf.nvim
+    (mkNvimPlugin inputs.centerpad-nvim "centerpad.nvim") # center the buffer with padding | https://github.com/smithbm2316/centerpad.nvim
     # ^ bleeding-edge plugins from flake inputs
     which-key-nvim
   ];
