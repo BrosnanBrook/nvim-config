@@ -21,8 +21,16 @@ opt.showmatch = true -- Highlight matching parentheses, etc
 opt.incsearch = true
 opt.hlsearch = true
 
-opt.spell = true
+-- Spell checking only for prose, not code (in code it flags words in strings
+-- and comments like "geoms" or "todo"). Toggle anywhere with <leader>S.
+opt.spell = false
 opt.spelllang = 'en'
+vim.api.nvim_create_autocmd('FileType', {
+  pattern = { 'markdown', 'text', 'gitcommit' },
+  callback = function()
+    vim.opt_local.spell = true
+  end,
+})
 
 opt.expandtab = true
 opt.tabstop = 2
