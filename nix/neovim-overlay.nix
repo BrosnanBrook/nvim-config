@@ -84,6 +84,12 @@ with final.pkgs.lib; let
     (mkNvimPlugin inputs.centerpad-nvim "centerpad.nvim") # center the buffer with padding | https://github.com/smithbm2316/centerpad.nvim
     # ^ bleeding-edge plugins from flake inputs
     which-key-nvim
+    # debugging (gdb >= 14 speaks DAP natively, no extra adapter needed)
+    nvim-dap # https://github.com/mfussenegger/nvim-dap
+    nvim-dap-ui # https://github.com/rcarriga/nvim-dap-ui
+    nvim-nio # async library required by nvim-dap-ui
+    nvim-dap-virtual-text # inline variable values while debugging
+    nvim-autopairs # auto-close brackets/quotes | https://github.com/windwp/nvim-autopairs
   ];
 
   extraPackages = with pkgs; [
